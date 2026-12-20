@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <UseSystemDrawing>true</UseSystemDrawing>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>OpenAIWorkTank</AssemblyName>
+    <ApplicationIcon>assets\OpenAIWorkTank.ico</ApplicationIcon>
+    <Version>$(WorkTankVersion)</Version>
+    <Product>$(WorkTankDisplayName)</Product>
+    <AssemblyTitle>$(WorkTankDisplayName)</AssemblyTitle>
+    <PublishSingleFile>true</PublishSingleFile>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+  </PropertyGroup>
+  <ItemGroup><Compile Remove="Sdk\**\*.cs" /><Compile Remove="Tests\**\*.cs" /><Compile Remove="Installer\**\*.cs" /><Compile Remove="Uninstaller\**\*.cs" /><Compile Remove="Cli\**\*.cs" /><Compile Remove="BackUp\**\*.cs" /></ItemGroup>
+  <ItemGroup><InternalsVisibleTo Include="OpenAIWorkTank.Tests" /></ItemGroup>
+</Project>
+
+
+
+
+
+

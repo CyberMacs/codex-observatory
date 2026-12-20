@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType><TargetFramework>net10.0-windows</TargetFramework><UseWindowsForms>true</UseWindowsForms>
+    <ApplicationIcon>..\assets\OpenAIWorkTank.ico</ApplicationIcon><PublishSingleFile>true</PublishSingleFile><SelfContained>true</SelfContained>
+    <AssemblyName>OpenAIWorkTank-Setup</AssemblyName>
+    <ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable><Version>$(WorkTankVersion)</Version>
+    <Product>$(WorkTankDisplayName)</Product>
+    <AssemblyTitle>$(WorkTankDisplayName) – telepítő</AssemblyTitle>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+    <PayloadDir Condition="'$(PayloadDir)' == ''">..\Final</PayloadDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="$(PayloadDir)\OpenAIWorkTank.exe" LogicalName="OpenAIWorkTank.exe" />
+    <EmbeddedResource Include="$(PayloadDir)\CodexQuota.exe" LogicalName="CodexQuota.exe" />
+    <EmbeddedResource Include="$(PayloadDir)\Uninstall.exe" LogicalName="Uninstall.exe" />
+  </ItemGroup>
+  <ItemGroup><Compile Include="..\App\ReleaseInfo.cs" Link="ReleaseInfo.cs" /></ItemGroup>
+</Project>
+
+

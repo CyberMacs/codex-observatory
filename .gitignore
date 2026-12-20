@@ -1,0 +1,43 @@
+# .NET build output
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+
+# Locally generated publish and installer staging folders
+publish-*/
+publish-tmp/
+installer-publish*/
+installer-stage/
+installer-v*/
+
+# End-user builds: distribute through GitHub Releases, not Git history
+Final/
+
+# Local diagnostics and generated protocol files
+logs/
+QA/live-publish*.json
+schemas/
+docs/github-readiness/
+
+# Local safety copies
+BackUp/
+
+# Windows Explorer
+Thumbs.db
+Desktop.ini
+
+# Private settings, local data and archives
+.env
+.env.*
+*.sqlite
+*.sqlite-*
+*.db
+*.db-*
+*.zip
+*.pfx
+*.pem
+*.key
+QA/
+config.json
+settings.json

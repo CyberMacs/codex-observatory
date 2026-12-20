@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType><TargetFramework>net10.0-windows</TargetFramework><UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable><Version>$(WorkTankVersion)</Version>
+    <Product>$(WorkTankDisplayName)</Product>
+    <AssemblyTitle>$(WorkTankDisplayName) – eltávolító</AssemblyTitle>
+    <ApplicationIcon>..\assets\OpenAIWorkTank.ico</ApplicationIcon><AssemblyName>Uninstall</AssemblyName>
+    <PublishSingleFile>true</PublishSingleFile><IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+  </PropertyGroup>
+  <ItemGroup><Compile Include="..\Installer\Deployment.cs" Link="Deployment.cs" /></ItemGroup>
+  <ItemGroup><Compile Include="..\App\ReleaseInfo.cs" Link="ReleaseInfo.cs" /></ItemGroup>
+</Project>

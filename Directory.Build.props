@@ -1,0 +1,9 @@
+<Project>
+  <PropertyGroup>
+    <WorkTankVersion>2.1.0</WorkTankVersion>
+    <WorkTankDisplayName>Codex Observatory v$(WorkTankVersion)</WorkTankDisplayName>
+    <PathMap>$(MSBuildThisFileDirectory)=/_/</PathMap>
+    <DebugType>none</DebugType>
+    <DebugSymbols>false</DebugSymbols>
+  </PropertyGroup>
+</Project>

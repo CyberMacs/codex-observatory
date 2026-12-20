@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <DisableWinExeOutputInference>true</DisableWinExeOutputInference>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>CodexQuota</AssemblyName>
+    <Version>$(WorkTankVersion)</Version>
+    <Product>$(WorkTankDisplayName)</Product>
+    <AssemblyTitle>$(WorkTankDisplayName) – Codex-kvótaparancs</AssemblyTitle>
+    <ApplicationIcon>..\assets\OpenAIWorkTank.ico</ApplicationIcon>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+  </PropertyGroup>
+  <ItemGroup><ProjectReference Include="..\OpenAIWorkTank.csproj" /></ItemGroup>
+</Project>
