@@ -2,11 +2,11 @@
 
 Requirements are Windows x64, .NET 10 SDK, PowerShell, and Windows' built-in SQLite library. The runtime package is self-contained.
 
-\`\`\`powershell
+```powershell
 dotnet build OpenAIWorkTank.csproj -c Release
 dotnet run --project Tests/OpenAIWorkTank.Tests.csproj -c Release
 .\build.ps1 -Installer
-\`\`\`
+```
 
 To use a custom SDK installation, pass its full path using the build script's DotnetPath parameter.
 

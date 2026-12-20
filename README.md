@@ -24,9 +24,9 @@ The app verifies local file readback. Cloud upload and delivery depend on the ex
 
 Install .NET 10 SDK on Windows and run:
 
-\`\`\`powershell
+```powershell
 .\build.ps1 -Installer
-\`\`\`
+```
 
 The build runs the test suite and creates Windows x64 self-contained EXE files under the ignored Final directory. See [BUILD.md](BUILD.md) for details.
 
