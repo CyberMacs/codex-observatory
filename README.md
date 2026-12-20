@@ -2,6 +2,16 @@
 
 An independent Windows desktop quota monitor for Codex. The dashboard uses the installed, authenticated Codex CLI App Server and local session telemetry to display account quotas, quota reset times, gift expiry information, history, models, projects and conversations.
 
+## Screenshots
+
+The screenshots show an example session with account and project information.
+
+![Quota overview](docs/screenshots/quota-overview.png)
+
+![Model distribution](docs/screenshots/models.png)
+
+![Projects](docs/screenshots/projects.png)
+
 ## Getting started
 
 - Windows 10/11 x64 and an installed Codex CLI signed in to your own account are required.
